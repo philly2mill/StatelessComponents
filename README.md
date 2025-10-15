@@ -26,3 +26,16 @@ This project is for educational purposes and showcases basic React concepts incl
 
 ## Folder Structure
 
+project/
+│
+└── src/
+├── App.js # Main app component
+├── App.css # Styling for the app
+├── index.js # React entry point
+└── Components/
+├── chicken.js # Stateless component
+└── Grill.js # Stateful component
+
+
+## Start React 
+npm start
